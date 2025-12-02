@@ -1,1 +1,9 @@
-{"name": "Gest\u00e3o C\u00e3o Mimado", "short_name": "C\u00e3o Mimado", "start_url": ".", "display": "standalone", "background_color": "#ffffff", "description": "Sistema de gest\u00e3o de banho e tosa", "icons": []}
+{
+  "name": "Gestão Cão Mimado",
+  "short_name": "Cão Mimado",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4caf50",
+  "icons": []
+}
